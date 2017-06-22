@@ -1,0 +1,13 @@
+```
+[steam.mysteam]
+#login/pass of your bot.
+#Use a dedicated user for this and not your own account!
+Login="yourlogin"
+Password="yourpass"
+
+#steamguard mail authcode (not the 2FA code)
+#OPTIONAL
+Authcode="ABCE12"
+
+RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+```

@@ -1,0 +1,16 @@
+:warning:
+**Create a dedicated user first. It will not relay messages from yourself if you use your account**
+
+```
+[matrix.mymatrix]
+#Server is your homeserver (eg https://matrix.org)
+Server="https://matrix.org"
+
+#login/pass of your bot.
+#Use a dedicated user for this and not your own!
+#Messages sent from this user will not be relayed to avoid loops.
+Login="yourlogin"
+Password="yourpass"
+
+RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+```

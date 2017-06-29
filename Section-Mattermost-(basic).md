@@ -3,7 +3,6 @@
 
 ```
 [mattermost.mymattermost]
-useAPI=true
 #The mattermost hostname. (do not prefix it with http or https)
 Server="yourmattermostserver.domain"
 

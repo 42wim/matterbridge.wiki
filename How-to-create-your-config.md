@@ -9,7 +9,8 @@ In the example we only use 2 protocols.
 * [[Section-Discord-(basic)]] 
 * [[Section-Slack-(basic)]] 
 * [[Section-Telegram-(basic)]] 
-* [[Section-Mattermost-(basic)]] 
+* [[Section-Mattermost-(basic)]] (use this if you don't have SSL/https enabled)
+* [[Section-Mattermost-(basic) https]] 
 * [[Section-Gitter-(basic)]] 
 * [[Section-IRC-(basic)]] 
 * [[Section-RocketChat-(basic)]] 

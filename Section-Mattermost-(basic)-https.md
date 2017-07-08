@@ -1,3 +1,7 @@
+:warning:
+**Create a dedicated user (a new account specifically for the bot) first.   
+It will not relay messages from yourself if you use your account**
+
 ```
 [mattermost.mymattermost]
 #The mattermost hostname. (do not prefix it with http or https)

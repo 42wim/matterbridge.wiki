@@ -1,3 +1,4 @@
+```
 [mattermost.mymattermost]
 #The mattermost hostname. (do not prefix it with http or https)
 Server="yourmattermostserver.domain:443"
@@ -15,3 +16,4 @@ Password="yourpass"
 #(instead of https) to your mattermost.
 NoTLS=false
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+```

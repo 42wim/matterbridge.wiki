@@ -16,8 +16,5 @@ Team="yourteam"
 Login="yourlogin"
 Password="yourpass"
 
-#Enable this (set to true) to make a http connection 
-#(instead of https) to your mattermost.
-NoTLS=false
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```

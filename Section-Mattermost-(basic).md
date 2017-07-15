@@ -20,4 +20,5 @@ Password="yourpass"
 #(instead of https) to your mattermost.
 NoTLS=false
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+PrefixMessagesWithNick=true
 ```

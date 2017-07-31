@@ -9,6 +9,6 @@ WebhookURL="https://yourdomain/hooks/yourhookkey"
 #See administration - integrations - new integration - outgoing webhook
 WebhookBindAddress="0.0.0.0:9999"
 
-Nick="rocketbot"
+Nick="rocket.cat"
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```

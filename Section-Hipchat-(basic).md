@@ -1,4 +1,4 @@
-Go to https://www.hipchat.com/account/xmpp and use it to fill in the settings below
+Go to https://<yourteam>.hipchat.com/account/xmpp and use it to fill in the settings below
 ```
 [xmpp.myhipchat]
 Server="chat.hipchat.com:5222"

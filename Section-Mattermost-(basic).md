@@ -1,5 +1,5 @@
 :warning:
-**Create a dedicated user (a new account specifically for the matterbridge) first.   
+**Create a dedicated user (a new account specifically for matterbridge) first.   
 It will not relay messages from yourself if you use your account**
 
 ```

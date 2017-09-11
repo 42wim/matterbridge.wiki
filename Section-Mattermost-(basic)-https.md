@@ -17,4 +17,5 @@ Login="yourlogin"
 Password="yourpass"
 
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+PrefixMessagesWithNick=true
 ```

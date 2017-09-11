@@ -53,6 +53,7 @@ For the correct ```channel=mychannel``` settings, look at [[Gateway-config-(chan
 And save your matterbridge.toml file
 
 ```
+# this must always be [[gateway]], don't use anything else
 [[gateway]]
 name="gateway1"
 enable=true

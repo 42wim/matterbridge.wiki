@@ -3,7 +3,7 @@ Matterbridge is not going to implement it's own "mediaserver" instead we make us
 Caddy has automatic https support, so I'm going to describe this for https only.
 
 This mediaserver will be used to upload media to services that don't have support for uploading images/video/files.   
-At this moment this is xmpp and gitter 
+At this moment this is xmpp, gitter and irc
 
 ## caddy install / configuration
 Go to https://caddyserver.com/download   

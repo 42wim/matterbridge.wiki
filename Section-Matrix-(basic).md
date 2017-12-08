@@ -13,4 +13,9 @@ Login="yourlogin"
 Password="yourpass"
 
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+
+#Whether to send the homeserver suffix. eg ":matrix.org" in @username:matrix.org
+#to other bridges, or only send "username".(true only sends username)
+#OPTIONAL (default false)
+NoHomeServerSuffix=false
 ```

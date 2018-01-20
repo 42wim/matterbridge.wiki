@@ -10,9 +10,9 @@ Paste the result in the config below
 ```
 [irc.twitch]
 #Add the oauth token here you got from https://twitchapps.com/tmi/
-password="oauth:yourtoken"
-nick="yournick"
-server="irc.chat.twitch.tv:6697"
+Password="oauth:yourtoken"
+Nick="yournick"
+Server="irc.chat.twitch.tv:6697"
 UseTLS=true
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```

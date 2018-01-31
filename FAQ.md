@@ -39,3 +39,8 @@ If you're running the login/password version you'll need to:
 * setting ```PrefixMessagesWithNick``` to ```true``` in ```mattermost``` section of your matterbridge.toml.
 
 Also look at the ```RemoteNickFormat``` setting.
+
+## Steam
+### Bridge doesn't seem to work
+See https://github.com/42wim/matterbridge/issues/351
+Apparently the account you use need to do a purchase on steam for it to work. 

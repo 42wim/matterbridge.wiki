@@ -1,3 +1,6 @@
+:warning: Apparently the account you use needs to do a purchase on steam first.   
+See https://github.com/42wim/matterbridge/issues/351 
+
 ```
 [steam.mysteam]
 #login/pass of your bot.

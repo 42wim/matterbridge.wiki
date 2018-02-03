@@ -1,5 +1,5 @@
 :warning: Apparently the account you use needs to do a purchase on steam first.   
-See https://github.com/42wim/matterbridge/issues/351 
+See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
 
 ```
 [steam.mysteam]

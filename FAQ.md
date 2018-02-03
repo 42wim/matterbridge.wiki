@@ -42,5 +42,5 @@ Also look at the ```RemoteNickFormat``` setting.
 
 ## Steam
 ### Bridge doesn't seem to work
-See https://github.com/42wim/matterbridge/issues/351
+See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
 Apparently the account you use need to do a purchase on steam for it to work. 

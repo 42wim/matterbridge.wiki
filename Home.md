@@ -3,6 +3,9 @@ Welcome to the matterbridge wiki!
 ### FAQ
 The [[FAQ]]  
 
+### Features
+[[Features]]
+
 ### Create your config
 Some simple steps to create your configuration: [[How-to-create-your-config]]
 

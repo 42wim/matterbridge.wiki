@@ -1,3 +1,14 @@
+Table of Contents
+=================
+
+   * [Support bridging between any protocols](#support-bridging-between-any-protocols)
+   * [Support multiple gateways(bridges) for your protocols](#support-multiple-gatewaysbridges-for-your-protocols)
+   * [Message edits and deletes](#message-edits-and-deletes)
+   * [Attachment / files handling](#attachment--files-handling)
+   * [Username and avatar spoofing](#username-and-avatar-spoofing)
+   * [Private groups](#private-groups)
+   * [API](#api)
+
 # Support bridging between any protocols
 Supported protocols are Discord, Gitter, IRC, Mattermost, Matrix, RocketChat, Slack, Steam, Telegram, XMPP (and our own rest API)   
 You can bridge between any (number) protocols. Even the same protocol!

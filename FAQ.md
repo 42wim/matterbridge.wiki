@@ -21,6 +21,9 @@ Kick bot from chat if it's already in it.
 Invite bot to chat.
 The order is important.
 ```
+### Matterbridge is still not relaying messages from Telegram
+Did you enable `MessageFormat="HTML"` in your config?  
+You could be sending invalid HTML. Set it to `MessageFormat=""`
 
 ## Mattermost
 ### "version not supported error"

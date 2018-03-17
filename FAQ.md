@@ -18,6 +18,10 @@ You can find the number in the URL of the channel:
 
 Instead of `channel="name"` set `channel="ID:number2"`
 
+### Seeing id's instead of usernames on the other bridges ?
+
+If you want roles/groups mentions to be shown with names instead of ID,  you'll need to give your bot the "Manage Roles" permission.
+
 ## Telegram 
 ### Matterbridge is not relaying messages from Telegram
 See 

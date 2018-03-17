@@ -8,6 +8,16 @@ When you delete a message on another bridge slack, they will be deleted on gitte
 So slack <=> gitter bridge, deleting messages when on gitter doesn't get deleted on slack.   
 On the same bridge, deleting messages on slack gets also deleted on gitter.
 
+## Discord
+### Discord is not getting or receiving messages
+Did you specify the correct channel name ?    
+Try using the ID.
+
+You can find the number in the URL of the channel:
+`https://discordapp.com/channels/number1/number2`
+
+Instead of `channel="name"` set `channel="ID:number2"`
+
 ## Telegram 
 ### Matterbridge is not relaying messages from Telegram
 See 

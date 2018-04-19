@@ -1,5 +1,11 @@
 ## Something doesn't work
 First create a basic configuration following https://github.com/42wim/matterbridge/wiki/How-to-create-your-config
+
+## Slack
+### Messages come from Slack API tester
+Did you set `RemoteNickFormat`?
+Try adding `RemoteNickFormat="<{NICK}>"`
+
 ## Gitter
 ### Messages deleted on gitter aren't deleted on other bridges
 Gitter doesn't send delete events to their API, so we can't pick those up.   

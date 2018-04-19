@@ -3,7 +3,7 @@ First create a basic configuration following https://github.com/42wim/matterbrid
 
 ## Slack
 ### Messages come from Slack API tester
-Did you set `RemoteNickFormat`?
+Did you set `RemoteNickFormat`?    
 Try adding `RemoteNickFormat="<{NICK}>"`
 
 ## Gitter

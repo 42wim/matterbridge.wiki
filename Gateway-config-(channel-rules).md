@@ -17,4 +17,5 @@ Below you can find how the channels (protocolchannel, and protocol2channel) shou
                encrypted rooms are not supported in matrix
 * steam      - chatid (a large number).
                The number in the URL when you click "enter chat room" in the browser
+* zulip      - stream (without the #)
 ```

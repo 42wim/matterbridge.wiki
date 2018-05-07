@@ -19,6 +19,7 @@ In the example we only use 2 protocols.
 * [[Section-Steam-(basic)]] 
 * [[Section-Hipchat-(basic)]] 
 * [[Section-Twitch-(basic)]]
+* [[Section-Zulip-(basic)]]
 
 In the example below we want messages from channel ```#general``` on discord to be sent to channel ```42wim/mygreatproject``` on gitter.   
 (and messages from channel ```42wim/mygreatproject``` on gitter to channel ```#general``` on discord

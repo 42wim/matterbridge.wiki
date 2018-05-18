@@ -28,6 +28,13 @@ Instead of `channel="name"` set `channel="ID:number2"`
 
 If you want roles/groups mentions to be shown with names instead of ID,  you'll need to give your bot the "Manage Roles" permission.
 
+### Can I join the bot to a server I don't own ?
+
+You need permissions on the server to be able to join the bot, if you're allowed to here's how you do it:
+Click on the bot here: https://discordapp.com/developers/applications/me
+
+Click the "Generate OAUTH" button, copy the URL and paste it into your address bar, open the page and you'll see the drop down menu for adding the bot to any server you have permissions on.
+
 ## Telegram 
 ### Matterbridge is not relaying messages from Telegram
 See 

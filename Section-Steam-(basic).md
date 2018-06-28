@@ -14,3 +14,12 @@ Authcode="ABCE12"
 
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
+
+Gateway configuration:
+https://github.com/42wim/matterbridge/wiki/Gateway-config-%28channel-rules%29
+
+Troubleshooting Tips:
+* Disable Steam Guard and Family View
+* ~18 digit numeric group ID in the channel="123456789012345678" section of the gateway
+* Find group id from URL of group profile https://steamcommunity.com/gid/123456789012345678
+* Vanity URLs will obfuscate the gid

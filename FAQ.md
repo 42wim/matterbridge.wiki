@@ -1,5 +1,6 @@
 ## Something doesn't work
 First create a basic configuration following https://github.com/42wim/matterbridge/wiki/How-to-create-your-config
+
 Also read the [features](https://github.com/42wim/matterbridge/wiki/Features)
 
 ## Slack

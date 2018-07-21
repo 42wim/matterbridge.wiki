@@ -3,6 +3,7 @@ First create a basic configuration following https://github.com/42wim/matterbrid
 
 Also read the [features](https://github.com/42wim/matterbridge/wiki/Features)
 
+FAQ for:
 * [Slack](#slack)
 * [Discord](#discord)
 * [Telegram](#telegram)
@@ -43,7 +44,7 @@ Click on the bot here: https://discordapp.com/developers/applications/me
 
 Click the "Generate OAUTH" button, copy the URL and paste it into your address bar, open the page and you'll see the drop down menu for adding the bot to any server you have permissions on.
 
-## Files/images not getting uploade ?
+## Files/images not getting uploaded ?
 If you are using the discord webhook and the discord token, the webhook will be used for posting messages.
 The webhook can't do native upload of files/images to discord.
 

@@ -1,4 +1,13 @@
 # A Matterbridge integration for your Slack Workspace
+
+### Contents
+
+[Bot-based Setup](#bot-based-setup)<br/>
+[Legacy Setup](#legacy-setup)
+
+---
+
+# Bot-based Setup
 Slack's model for bot users and other third-party integrations revolves around Slack Apps. They have been around for a while and are the only and default way of integrating services like Matterbridge going forward.
 
 ## Create the Slack App

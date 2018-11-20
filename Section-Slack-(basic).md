@@ -32,4 +32,4 @@ This is a simple comparison of the Slack connection methods, to help you underst
 | 1. Auto-join channels |   | ✅ | ✅ |
 | 3. Uses separate integration slot | :x: |   |   |
 | 4. User's outgoing messages relayed | ✅ |   | ✅ |
-| 5. File uploads show as | bot | you | dedicated user |
+| 5. File uploads show as ___. | bot | you | dedicated user |

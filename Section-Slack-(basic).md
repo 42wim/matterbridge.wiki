@@ -25,7 +25,7 @@ RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 
 This is a simple comparison of the Slack connection methods, to help you understand the difference between each:
 
-| Token Type: | bot | "legacy" user (personal) | "legacy" user (dedicated) |
+| 👇 Feature \ Token Type 👉 | bot | "legacy" user (personal) | "legacy" user (dedicated) |
 |---|:---:|:---:|:---:|
 | Bridge Type | `slack` | `slack-legacy` | `slack-legacy` |
 | Supported | ✅ |   | ✅ |

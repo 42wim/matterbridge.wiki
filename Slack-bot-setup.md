@@ -10,6 +10,8 @@
 # Bot-based Setup
 Slack's model for bot users and other third-party integrations revolves around Slack Apps. They have been around for a while and are the only and default way of integrating services like Matterbridge going forward.
 
+Slack Docs: [Bot user tokens](https://api.slack.com/docs/token-types#bot)
+
 ## Create the Slack App
 1. Navigate to [your Apps page](https://api.slack.com/apps). You'll need to be logged in with an account that has administrative permissions over the Slack Workspace (server) that you want to sync with Matterbridge.
 
@@ -62,6 +64,8 @@ Now you are all set to go. Just configure and start your Matterbridge instance a
 # Legacy setup
 
 🛑 This setup is not recommended and will disappear in future versions of Matterbridge. Please use it only if you are absolutely sure that you can not use the normal setup. Legacy tokens are, as their name indicates, a legacy feature and Slack can in the future **deprecate them at short notice** as they have a weak security model and **give access to a wide-range of privileged actions**. Always store your token securely!
+
+Slack Docs: [Legacy tokens](https://api.slack.com/docs/token-types#legacy)
 
 ***
 

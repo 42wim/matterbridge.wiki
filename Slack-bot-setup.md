@@ -39,7 +39,7 @@ Now that we have a bot we need to give your new Slack App (and thus the bot) the
 
    Click on the `Save changes` button below the scopes once all scopes have been added.
 
-   ![Add permission scopes](https://i.imgur.com/ociS1y5.png)
+   ![Add permission scopes](https://imgur.com/kOnANiz.png)
 
 3. Scroll to the top of the same `OAuth & Permissions` page and click on the `Install App` (or `Reinstall App`) button. This will give a pop-up menu summarising the permission scopes that you just added and will ask for your confirmation to add the new App with its bot to your Workspace.
 

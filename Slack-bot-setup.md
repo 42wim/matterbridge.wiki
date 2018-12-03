@@ -35,7 +35,7 @@ Now that we have a bot we need to give your new Slack App (and thus the bot) the
    * Modify your public channels (`channels:write`)
    * Send messages as \<App name\> (`chat:write:bot`)
    * Send messages as user (`chat:write:user`)
-   * Access user’s profile and workspace profile fields (`users:profile:read`)
+   * Access user’s profile and workspace profile fields (`users.profile:read`)
 
    Click on the `Save changes` button below the scopes once all scopes have been added.
 

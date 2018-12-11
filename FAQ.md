@@ -15,6 +15,10 @@ FAQ for:
 Did you set `RemoteNickFormat`?    
 Try adding `RemoteNickFormat="<{NICK}>"`
 
+## Messages from other bots aren't getting relayed
+If you're using `WebhookURL` in your slack configuration this is normal.
+If you only have `Token` configuration this could be a bug, please open an issue.
+
 # Gitter
 ## Messages deleted on gitter aren't deleted on other bridges
 Gitter doesn't send delete events to their API, so we can't pick those up.   

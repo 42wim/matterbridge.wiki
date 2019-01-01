@@ -19,3 +19,7 @@ Below you can find how the channels (protocolchannel, and protocol2channel) shou
                The number in the URL when you click "enter chat room" in the browser
 * zulip      - stream (without the #)
 ```
+
+### Discord
+
+See Section docs for special features

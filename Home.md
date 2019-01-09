@@ -3,6 +3,9 @@ Welcome to the matterbridge wiki!
 ### FAQ
 The [[FAQ]]  
 
+### API
+See [[Api]]
+
 ### Features
 [[Features]]
 

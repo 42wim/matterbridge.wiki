@@ -61,5 +61,5 @@ See webhook in advanced for specific bridge information TODO
 Private groups are supported for Mattermost and Slack
 
 # API
-TODO
+See [[Api]]
 

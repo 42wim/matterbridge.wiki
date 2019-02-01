@@ -10,11 +10,11 @@ RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ### Setup
 Matterbridge can output your chat number as debug information. Here's how.
 - Bring up a bot as described above and retrieve your API token. 
- - Make to sure to disable privacy mode on the bot.
+ - Make sure to disable privacy mode on the bot.
 - Configure Matterbridge as illustrated above
 - Join the bot to your Telegram group
 ### Generate events / output
-- Start Matterbridge with your new configuration in debug mode like so: ``` matterbridge -debug -config matterbridge.toml```
+- Start Matterbridge with your new configuration in debug mode like so: ``` matterbridge -debug -conf matterbridge.toml```
 - Create traffic in your group, chat up your bot.
 - Matterbridge will output debug information, this will look similar to this
 ```

@@ -1,4 +1,4 @@
-How to develop a new gateway?
+How to develop a new gateway/bridge?
 
 ## Step-by step list
 

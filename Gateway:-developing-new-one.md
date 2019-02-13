@@ -10,7 +10,6 @@ How to develop a new gateway/bridge?
   - `yourbridge.go` with main struct and implementation of the `Bridger` interface
   - `handlers.go` with handling messages incoming to Bridge
   - `helpers.go` for all the misc fucntions and helpers
-- [ ] While sending the message to the bridge make sure that you set the `config.Message.Channel` field to channel as it is mentioned in the config file.
 - [ ] Minimal set of features is sending and receiving text messages working.
 - [ ] Documentation
   - [ ] Add a [sample configuration](https://github.com/42wim/matterbridge/commit/6372d599b1ca2497aa49142d10496f345041b678#diff-0fcc5f77f08a4f4106d2da34c4dcd133) of your bridge to `matterbridge.toml.sample` and explain all the custom options
@@ -52,3 +51,20 @@ Handle messages
 - [ ] video
 - [ ] contacts?
 - [ ] any other?
+
+
+## FAQ
+
+**How can I set the default RemoteNickFormat for a protocol so users don't have to do it in a config file?**
+
+@42wim?
+
+**Why on Slack I see bot name instead of remote username?**
+
+Check if you:
+- [ ] did set `Message.Username` on the message being relayed
+- [ ] did set `RemoteNickFormat` in config file
+
+**Sending message to the bridge don't work**
+
+- [ ] Channels must match. While sending the message to the bridge make sure that you set the `config.Message.Channel` field to channel as it is mentioned in the config file.

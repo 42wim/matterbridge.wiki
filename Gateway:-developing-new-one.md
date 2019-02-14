@@ -34,6 +34,8 @@ Features:
 - [ ] Show profile pictures from your bridge in relayed messages
 - [ ] Show profile picture in your bridge
 - [ ] Handle reply/thread messages
+- [ ] Handle deletes
+- [ ] Handle edits
 - [ ] Handle notifications 
 - [ ] Create a channel if it doesn't exist
 - [ ] Sync channel metadata (name, topic, etc.)

@@ -15,3 +15,4 @@ Some simple steps to create your configuration: [[How-to-create-your-config]]
 ### Screenshots
 Screenshots matrix/gitter/slack/discord/mattermost/irc
 ![](https://i.snag.gy/kKs309.jpg)
+![](https://user-images.githubusercontent.com/849975/52647227-9c3a5300-2ee4-11e9-9c57-ea096473aba8.png)

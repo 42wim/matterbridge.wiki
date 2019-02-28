@@ -5,7 +5,8 @@
 Number="+48111222333"
 
 # First time that you login you will need to scan QR code, then credentials will be saved in 
-# a session file. If you won't set SessionFile then you will need to scan QR code on every restart
+# a session file. 
+# If you won't set SessionFile then you will need to scan QR code on every restart.
 # optional (by default the session is stored only in memory, till restarting matterbridge)
 SessionFile="session-48111222333.gob"
 

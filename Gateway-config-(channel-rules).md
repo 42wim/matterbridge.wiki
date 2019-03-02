@@ -21,8 +21,8 @@ Below you can find how the channels (protocolchannel, and protocol2channel) shou
                The number in the URL when you click "enter chat room" in the browser
 * whatsapp   - 48111222333-123455678999@g.us A unique group JID;
                if you specify an empty string bridge will list all the possibilities
-             - "Group Name" if you specify a group name the bridge will hint its JID to specify as group 
-               names might change in time and contain weird emoticons
+             - "Group Name" if you specify a group name the bridge will hint its JID to 
+               specify as group names might change in time and contain weird emoticons
 * zulip      - stream/topic:mytopic (without the #)
 ```
 

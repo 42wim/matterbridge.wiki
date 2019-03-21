@@ -9,6 +9,7 @@ FAQ for:
 * [Telegram](#telegram)
 * [Mattermost](#mattermost)
 * [Steam](#steam)
+* [rocketchat](#rocketchat)
 
 # Slack
 ## Messages come from Slack API tester
@@ -112,3 +113,7 @@ Also look at the ```RemoteNickFormat``` setting.
 ## Bridge doesn't seem to work
 See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
 Apparently the account you use need to do a purchase on steam for it to work. 
+
+## Rocketchat
+## Alias not changing when messages are sent without receiving other messages between 
+Bug in rocketchat. See: https://github.com/RocketChat/Rocket.Chat/issues/7549

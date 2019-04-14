@@ -102,3 +102,5 @@ Run matterbridge
 ./matterbridge -conf matterbridge.toml
 ```
 
+### Step 8 optional
+Look at more advanced [[Settings]] that you can add to your bridges.

@@ -1,5 +1,11 @@
 Welcome to the matterbridge wiki!  
 
+### Create your config
+Some simple steps to create your configuration: [[How-to-create-your-config]]
+
+### Settings
+All possible [[Settings]]
+
 ### FAQ
 The [[FAQ]]  
 
@@ -8,9 +14,6 @@ See [[Api]]
 
 ### Features
 [[Features]]
-
-### Create your config
-Some simple steps to create your configuration: [[How-to-create-your-config]]
 
 ### Screenshots
 Screenshots matrix/gitter/slack/discord/mattermost/irc

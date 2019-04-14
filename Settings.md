@@ -214,7 +214,9 @@ The string "{BRIDGE}" (case sensitive) will be replaced by the sending bridge. \
 The string "{LABEL}" (case sensitive) will be replaced by label= field of the sending bridge. \
 The string "{PROTOCOL}" (case sensitive) will be replaced by the protocol used by the bridge. \
 The string "{GATEWAY}" (case sensitive) will be replaced by the origin gateway name that is replicating the message. \
-The string "{CHANNEL}" (case sensitive) will be replaced by the origin channel name used by the bridge. 
+The string "{CHANNEL}" (case sensitive) will be replaced by the origin channel name used by the bridge. \
+The string "{TENGO}" (case sensitive) will be replaced by the output of the RemoteNickFormat script under `[tengo]` \
+The string "{NOPINGNICK}" (case sensitive) will be replaced by the actual nick / username, but with a ZWSP inside the nick, so the irc user with the same nick won't get pinged. See https://github.com/42wim/matterbridge/issues/175 for more information
 
 Setting: OPTIONAL, RELOADABLE, GENERAL, ALL \
 Format: string \

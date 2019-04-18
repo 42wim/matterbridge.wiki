@@ -57,6 +57,7 @@
     - [SkipTLSVerify](#skiptlsverify-1)
     - [UseSASL](#usesasl)
     - [UseTLS](#usetls)
+    - [VerboseJoinPart](#verbosejoinpart)
 - [Matrix](#matrix)
     - [Login *](#login-)
     - [NoHomeServerSuffix](#nohomeserversuffix)
@@ -669,6 +670,16 @@ Format: boolean \
 Example: enable it
 
 `UseTLS=true`
+
+## VerboseJoinPart
+Enable to show verbose users joins/parts (ident@host) from other bridges
+Currently works for messages from the following bridges: irc
+
+Setting: OPTIONAL \
+Format: boolean \
+Example: enable it
+
+`VerboseJoinPart=true`
 
 # Matrix
 

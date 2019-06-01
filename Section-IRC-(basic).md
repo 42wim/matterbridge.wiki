@@ -11,8 +11,8 @@ RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
 [irc.myirc]
 Nick="yournick" # <== change this
-NickServNick="NickServ" # <== change this if necessary
-NickServPassword="yourpass" # <== change this
+NickServNick="yournick" # <== change this if necessary (your nick registered with nickserv)
+NickServPassword="yourpass" # <== change this (your pass with nickserv)
 Server="irc.freenode.net:6697"
 UseTLS=true
 UseSASL=true

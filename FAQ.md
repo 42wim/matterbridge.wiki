@@ -86,6 +86,8 @@ You could be sending invalid HTML. Set it to `MessageFormat=""`
 
 More info in https://github.com/42wim/matterbridge/blob/master/matterbridge.toml.sample#L836-L838
 
+## Matterbridge is not deleting messages from telegram to other bridges
+Telegram doesn't has "deleted messages" metadata, so we don't know which messages are deleted.
 
 # Mattermost
 ## mattermost not sending to other bridges.

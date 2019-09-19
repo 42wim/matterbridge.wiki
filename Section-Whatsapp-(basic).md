@@ -18,3 +18,5 @@ QrOnWhiteTerminal=false
 # Original nick will be part of the message.
 RemoteNickFormat="[{PROTOCOL}] @{NICK}: "
 ```
+
+For a full working example see: https://github.com/Code-for-All/matterbridge-config/blob/master/matterbridge.toml

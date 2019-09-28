@@ -26,7 +26,7 @@ Below is a feature list that you might copy to your issue.
 Features:
 - [ ] Connect to external service
 - [ ] Get all active chats
-- [ ] Check if chosen channels exist exgternally
+- [ ] Check if chosen channels exist externally
 - [ ] Connect to chosen channel
 - [ ] Show nicknames in external service
 - [ ] Show nicknames in relayed messages

@@ -111,6 +111,10 @@ If you're running the login/password version you'll need to:
 
 Also look at the ```RemoteNickFormat``` setting.
 
+### Session expire
+Use personal access tokens that don't expire https://docs.mattermost.com/developer/personal-access-tokens.html
+or increase the session timeout, see https://forum.mattermost.org/t/solved-removing-the-session-timeout/3033
+
 ## Steam
 ## Bridge doesn't seem to work
 See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663

@@ -21,6 +21,7 @@ In the example we only use 2 protocols.
 * [[Section-Twitch-(basic)]]
 * [[Section-Zulip-(basic)]]
 * [[Section-Whatsapp-(basic)]]
+* [[Section-Keybase-(basic)]]
 
 In the example below we want messages from channel ```#general``` on discord to be sent to channel ```42wim/mygreatproject``` on gitter.   
 (and messages from channel ```42wim/mygreatproject``` on gitter to channel ```#general``` on discord

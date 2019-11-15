@@ -4,11 +4,7 @@ If you run matterbridge as a service in systemd and want to use a bridge with ke
 
 ### Example service
 
-Create a matterbridge.service file in 
-
-`/usr/lib/systemd/user/`
-
-->
+Create a matterbridge.service -> `/usr/lib/systemd/user/` ->
 
 ```
 [Unit]
@@ -25,8 +21,11 @@ WantedBy=multi-user.target
 ```
 
 *Start service* - `systemctl --user start matterbridge.service`
+
 *Stop service* - `systemctl --user stop matterbridge.service`
+
 *Check Status* - `systemctl --user status matterbridge.service`
 
 *Start at System Startup* - `systemctl --user enable matterbridge.service`
+
 **If you are using an SSH session, user services might shut down, use this to prevent:**  `loginctl enable-linger`

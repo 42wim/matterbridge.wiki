@@ -7,21 +7,22 @@ You can select as much different protocols as you like.
 In the example we only use 2 protocols.
 
 * [[Section-Discord-(basic)]] 
-* [[Section-Slack-(basic)]] 
-* [[Section-Telegram-(basic)]] 
+* [[Section-Gitter-(basic)]] 
+* [[Section-Hipchat-(basic)]] 
+* [[Section-IRC-(basic)]] 
+* [[Section-Keybase-(basic)]]
+* [[Section-Matrix-(basic)]] 
 * [[Section-Mattermost-(basic)]] (use this if you don't have SSL/https enabled)
 * [[Section-Mattermost-(basic) https]] 
-* [[Section-Gitter-(basic)]] 
-* [[Section-IRC-(basic)]] 
 * [[Section-RocketChat-(basic)]] 
-* [[Section-XMPP-(basic)]] 
-* [[Section-Matrix-(basic)]] 
+* [[Section-Sshchat-(basic)]]
+* [[Section-Slack-(basic)]] 
 * [[Section-Steam-(basic)]] 
-* [[Section-Hipchat-(basic)]] 
+* [[Section-Telegram-(basic)]] 
 * [[Section-Twitch-(basic)]]
-* [[Section-Zulip-(basic)]]
 * [[Section-Whatsapp-(basic)]]
-* [[Section-Keybase-(basic)]]
+* [[Section-XMPP-(basic)]] 
+* [[Section-Zulip-(basic)]]
 
 In the example below we want messages from channel ```#general``` on discord to be sent to channel ```42wim/mygreatproject``` on gitter.   
 (and messages from channel ```42wim/mygreatproject``` on gitter to channel ```#general``` on discord

@@ -641,7 +641,7 @@ Setting: OPTIONAL, RELOADABLE \
 Format: Array of strings \
 Example: Send user a hello message and send something to chanserv
 
-`RunCommands=["PRIVMSG user hello","PRIVMSG chanserv something"]`
+`RunCommands=["PRIVMSG user :hello","PRIVMSG chanserv :something"]`
 
 ## Server *
 irc server to connect to. 

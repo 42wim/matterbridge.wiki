@@ -18,3 +18,7 @@ RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 
 
 ![](https://snag.gy/CvlUEH.jpg)
+
+## caveats
+
+- Sending attachments FROM zulip to other bridges is not supported at the moment.

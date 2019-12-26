@@ -206,6 +206,10 @@ PrefixMessagesWithNick=true
 If you want to bridge the `testing` channel in mattermost with the `general` channel in msteams the configuration will look like this:
 
 ```toml
+[[gateway]]
+name="gw"
+enable=true
+
 [[gateway.inout]]
 account = "mattermost.mymattermost"
 channel = "testing"
@@ -235,6 +239,10 @@ Login="yourlogin"
 Password="yourpass"
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 PrefixMessagesWithNick=true
+
+[[gateway]]
+name="gw"
+enable=true
 
 [[gateway.inout]]
 account = "mattermost.mymattermost"

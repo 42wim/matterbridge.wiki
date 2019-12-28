@@ -59,7 +59,7 @@ Click on `New Registration` (top)
 
 - Choose `graph API` 
 - Choose `delegated permissions`
-- Add `Group.Read.All` and `Group.ReadWrite.All`
+- Add `Group.Read.All`, `Group.ReadWrite.All` and `User.Read`
 
 ![image](https://user-images.githubusercontent.com/1810977/71424310-b4483a80-2690-11ea-8c28-051694f2972a.png)
 

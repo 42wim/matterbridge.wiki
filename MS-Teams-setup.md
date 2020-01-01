@@ -59,7 +59,8 @@ Click on `New Registration` (top)
 
 - Choose `graph API` 
 - Choose `delegated permissions`
-- Add `Group.Read.All`, `Group.ReadWrite.All` and `User.Read`
+- Add `Group.Read.All`, `Group.ReadWrite.All` and `User.Read`. These permissions are needed for sending/reading chat messages in a channel.
+- Add `Files.Read`, `Files.Read.All`, `Sites.Read.All`. These permissions are needed for reading the file attachments in messages.
 
 ![image](https://user-images.githubusercontent.com/1810977/71424310-b4483a80-2690-11ea-8c28-051694f2972a.png)
 

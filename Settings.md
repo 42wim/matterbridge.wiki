@@ -121,7 +121,7 @@
     - [InMessage](#inmessage)
     - [OutMessage](#outmessage)
     - [RemoteNickFormat](#remotenickformat-2)
-- [Whatsapp](#whatsapp)
+- [WhatsApp](#whatsapp)
     - [Number *](#number-)
     - [QrOnWhiteTerminal](#qronwhiteterminal)
     - [SessionFile](#sessionfile)
@@ -1230,7 +1230,7 @@ Example:
 
 `RemoteNickFormat="remotenickformat.tengo"`
 
-# Whatsapp
+# WhatsApp
 
 Basic config on https://github.com/42wim/matterbridge/wiki/Section-Whatsapp-(basic)
 

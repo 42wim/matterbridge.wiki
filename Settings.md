@@ -1232,7 +1232,7 @@ Example:
 
 # WhatsApp
 
-Basic config on https://github.com/42wim/matterbridge/wiki/Section-Whatsapp-(basic)
+Basic config on https://github.com/42wim/matterbridge/wiki/Section-WhatsApp-(basic)
 
 ## Number *
 Number you will use as a relay bot. Tip: Get some disposable sim card, don't rely on your own number.

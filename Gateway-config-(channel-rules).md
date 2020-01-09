@@ -47,7 +47,7 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
     - a large number
     - the number in the URL when you click "enter chat room" in the browser
 - telegram
-  - `chatid`
+  - `channel`
     - a large negative number, eg -123456789
     - [more information](https://www.linkedin.com/pulse/telegram-bots-beginners-marco-frau)
 - whatsapp

@@ -114,6 +114,7 @@
     - [MessageFormat](#messageformat)
     - [QuoteDisable](#quotedisable)
     - [QuoteFormat](#quoteformat)
+    - [DisableWebPagePreview](#disablewebpagepreview)
     - [Token *](#token--3)
     - [UseFirstName](#usefirstname)
     - [UseInsecureURL](#useinsecureurl)
@@ -1125,6 +1126,15 @@ Default: `"{MESSAGE} (re @{QUOTENICK}: {QUOTEMESSAGE})"` \
 Example: 
 
 `QuoteFormat="{MESSAGE} (re @{QUOTENICK}: {QUOTEMESSAGE})"`
+
+## DisableWebPagePreview
+Disables link previews for links in messages
+
+Setting: OPTIONAL, RELOADABLE \
+Format: boolean \
+Example: enable it
+
+`DisableWebPagePreview=true`
 
 ## Token *
 Token to connect with telegram API

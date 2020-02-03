@@ -19,7 +19,7 @@ Password="yourpass"
 #OPTIONAL (default false)
 PrefixMessagesWithNick=true
 
-#Your bot must have the role "bot". You it doesn't you will get the bug described in:
+#Your bot must have the role "bot". If it doesn't you will get the bug described in:
 #https://github.com/RocketChat/Rocket.Chat/issues/16097
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```

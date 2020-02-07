@@ -19,7 +19,7 @@
 **Gateways**  
 [[Gateway config (basic)]]  
 [[Gateway config (channel rules)]]  
-[[Discord|Section Discord (basic)]]
+[[Discord|Section Discord (basic)]]  
 [[Gitter|Section Gitter (basic)]]  
 [[Hipchat|Section Hipchat (basic)]]  
 [[IRC|Section IRC (basic)]]  

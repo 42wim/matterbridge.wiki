@@ -1,0 +1,46 @@
+[[Home]]  
+[[Features]]  
+[[FAQ]]  
+[[Settings]]  
+
+**Getting started**  
+[[How to create your config]]  
+[[Discord bot setup]]  
+[[Slack bot setup]]  
+[[MS Teams setup]]  
+
+**Deploy**  
+[[Deploy: Azure]]  
+[[Deploy: Docker]]  
+[[Deploy: Heroku]]  
+
+----
+
+**Gateways**  
+[[Gateway config (basic)]]  
+[[Gateway config (channel rules)]]  
+[[Gitter|Section Gitter (basic)]]  
+[[Hipchat|Section Hipchat (basic)]]  
+[[IRC|Section IRC (basic)]]  
+[[Keybase|Section Keybase (basic)]]  
+[[Matrix|Section Matrix (basic)]]  
+[[Mattermost|Section Mattermost (basic)]]  
+[[Mattermost (https)|Section Mattermost (basic) https]]  
+[[RocketChat|Section RocketChat (basic)]]  
+[[Slack|Section Slack (basic)]]  
+[[Sshchat|Section Sshchat (basic)]]  
+[[Steam|Section Steam (basic)]]  
+[[Telegram|Section Telegram (basic)]]  
+[[Twitch|Section Twitch (basic)]]  
+[[WhatsApp|Section WhatsApp (basic)]]  
+[[XMPP|Section XMPP (basic)]]  
+[[Zulip|Section Zulip (basic)]]  
+
+**Advanced**  
+[[Mediaserver setup|Mediaserver setup (advanced)]]  
+
+----
+
+**Developer**  
+[[API]]  
+[[Gateway: developing new one]]  

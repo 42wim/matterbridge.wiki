@@ -10,9 +10,9 @@
 [[MS Teams setup]]  
 
 **Deploy**  
-[[Deploy: Azure]]  
-[[Deploy: Docker]]  
-[[Deploy: Heroku]]  
+[[Azure|Deploy: Azure]]  
+[[Docker|Deploy: Docker]]  
+[[Heroku|Deploy: Heroku]]  
 
 ----
 

@@ -1,6 +1,6 @@
 # Configuration
 
-```
+```toml
 [whatsapp.mywhatsapp]
 # Number you will use as a relay bot. Tip: Get some disposable sim card, don't rely on 
 # your own number.

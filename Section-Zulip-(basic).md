@@ -1,4 +1,4 @@
-```
+```toml
 [zulip.myzulip]
 #Log in to the Zulip server.
 #Navigate to Settings () -> Your bots -> Add a new bot. 

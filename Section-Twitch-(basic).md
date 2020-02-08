@@ -7,7 +7,7 @@ Go to https://twitchapps.com/tmi/
 This will get you an oauth token "oauth:yourtoken"  
 Paste the result in the config below
 
-```
+```toml
 [irc.twitch]
 #Add the oauth token here you got from https://twitchapps.com/tmi/
 Password="oauth:yourtoken"

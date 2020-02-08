@@ -1,9 +1,7 @@
 :warning: Apparently the account you use needs to do a purchase larger than 5.00USD on steam first. Gifts also work for this.
 See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
 
-
-
-```
+```toml
 [steam.mysteam]
 #login/pass of your bot.
 #Use a dedicated user for this and not your own account!

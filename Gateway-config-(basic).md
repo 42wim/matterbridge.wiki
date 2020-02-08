@@ -1,4 +1,4 @@
-```
+```toml
 [[gateway]]
 name="gateway1"
 enable=true

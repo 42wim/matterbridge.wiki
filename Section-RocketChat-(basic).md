@@ -1,4 +1,4 @@
-```
+```toml
 [rocketchat.myrocketchat]
 #The rocketchat hostname. (prefix it with http or https)
 #REQUIRED (when not using webhooks)

@@ -1,4 +1,4 @@
-```
+```toml
 [xmpp.myxmpp]
 Server="jabber.example.com:5222"
 #Jid your userid

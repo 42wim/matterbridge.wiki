@@ -1,7 +1,7 @@
 :warning:
 **Create a dedicated user first. It will not relay messages from yourself if you use your account**
 
-```
+```toml
 [matrix.mymatrix]
 #Server is your homeserver (eg https://matrix.org)
 Server="https://matrix.org"

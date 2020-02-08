@@ -2,7 +2,7 @@
 **Create a dedicated user (a new account specifically for matterbridge) first.   
 It will not relay messages from yourself if you use your account**
 
-```
+```toml
 [mattermost.mymattermost]
 #The mattermost hostname. (do not prefix it with http or https)
 Server="yourmattermostserver.domain:80"

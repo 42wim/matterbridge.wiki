@@ -21,7 +21,7 @@ Discord webhooks are per-channel.  We can implement webhook creation and/or edit
 
 The resulting gateway configuration should look like this (for now, you'll need a gateway for each channel that works this way):
 
-```
+```toml
 [[gateway]]
 name="testing"
 enable=true

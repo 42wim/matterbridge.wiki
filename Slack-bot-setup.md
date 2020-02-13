@@ -13,12 +13,12 @@ Slack's model for bot users and other third-party integrations revolves around S
 
 Slack Docs: [Bot user tokens](https://api.slack.com/docs/token-types#bot)
 
-## Create the Slack App
-1. Navigate to [your Apps page](https://api.slack.com/apps). You'll need to be logged in with an account that has administrative permissions over the Slack Workspace (server) that you want to sync with Matterbridge.
+## Create the **classic** Slack App
+1. Navigate to [your Apps page](https://api.slack.com/apps?new_classic_app=1). You'll need to be logged in with an account that has administrative permissions over the Slack Workspace (server) that you want to sync with Matterbridge.
 
    ![Slack's App page](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-app-page.png)
 
-2. Click on the `Create App` button and fill in the app's name and select the right Slack Workspace before validating.
+2. Use [this link](https://api.slack.com/apps?new_classic_app=1) to create a classic app and fill in the app's name and select the right Slack Workspace before validating.
 
    ![Create a Slack App](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-create-app.png)
 

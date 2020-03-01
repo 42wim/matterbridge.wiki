@@ -31,6 +31,10 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
   - `channel_name`
     - the channel name as seen in the URL, not the displayname
     - https://yourmattermostserver/yourteam/channels/channel_name <- channel_name
+- msteams
+  - `channel="19:82caxxxxxxxxxxxxxxxxxxxxxxxx@thread.skype"
+    - as seen in the URL `?threadId=19:82abcxxxxxxxxx@thread.skype`
+    - [more information](MS-Teams-setup#channelid)
 - rocketchat
   - `#channel_name`
     - \# is required (also for private channels)

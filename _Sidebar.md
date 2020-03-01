@@ -27,6 +27,7 @@
 [[Keybase|Section Keybase (basic)]]  
 [[Matrix|Section Matrix (basic)]]  
 [[Mattermost|Section Mattermost (basic)]]  
+[[Microsoft Teams|Section MSteams (basic)]]  
 [[RocketChat|Section RocketChat (basic)]]  
 [[Slack|Section Slack (basic)]]  
 [[Sshchat|Section Sshchat (basic)]]  

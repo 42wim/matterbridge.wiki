@@ -48,7 +48,7 @@ If everything looks fine you can set it up as a systemd service
 
 Next up is creating a `matterbridge.service`
 
-```toml
+```ini
 [Unit]
 Description=matterbridge
 After=network.target

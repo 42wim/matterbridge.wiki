@@ -14,6 +14,9 @@ RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
 
 **Full list**
+
+<details><summary>Entire set of options that can be used in a Discord gateway</summary>
+
 ```toml
 [discord]
 
@@ -127,6 +130,8 @@ ShowTopicChange=false
 # Supported from the following bridges: slack
 SyncTopic=false
 ```
+
+</details>
 
 ## Username/avatar spoofing
 

@@ -10,7 +10,7 @@
 [[MS Teams setup]]  
 
 **Deploy**  
-[[Digitalocean|Deploy: Digitalocean]]  
+[[DigitalOcean|Deploy: Digitalocean]]  
 [[Azure|Deploy: Azure]]  
 [[Docker|Deploy: Docker]]  
 [[Heroku|Deploy: Heroku]]  

@@ -45,4 +45,4 @@
 
 **Developer**  
 [[API]]  
-[[Gateway: developing new one]]  
+[[Making gateways|Gateway: developing new one]]  

@@ -321,7 +321,7 @@ Example: do not upload html and htm extension
 ## MediaDownloadPath
 MediaDownloadPath is the filesystem path where the media file will be placed, instead of uploaded, for if Matterbridge has write access to the directory your webserver is serving. \
 It is an alternative to MediaServerUpload.
-More information https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%5Badvanced%5D
+More information https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29
 
 Setting: OPTIONAL, RELOADABLE, GENERAL \
 Format: string \

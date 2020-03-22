@@ -8,12 +8,12 @@ In the example we only use 2 protocols.
 
 * [[Section-Discord-(basic)]] 
 * [[Section-Gitter-(basic)]] 
-* [[Section-Hipchat-(basic)]] 
 * [[Section-IRC-(basic)]] 
 * [[Section-Keybase-(basic)]]
 * [[Section-Matrix-(basic)]] 
 * [[Section-Mattermost-(basic)]] (use this if you don't have SSL/https enabled)
 * [[Section-Mattermost-(basic) https]] 
+* [[Section-MSteams-(basic)]]
 * [[Section-RocketChat-(basic)]] 
 * [[Section-Sshchat-(basic)]]
 * [[Section-Slack-(basic)]] 

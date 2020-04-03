@@ -3,7 +3,7 @@
 ### Contents
 
 [Bot-based Setup](#bot-based-setup)<br/>
-[Legacy Setup](#legacy-setup)<br/>
+<strike>[Legacy Setup](#legacy-setup)</strike><br/>
 [Issues](#issues)
 
 ---
@@ -66,6 +66,8 @@ Now you are all set to go. Just configure and start your Matterbridge instance a
 
 
 # Legacy setup
+
+Update: 2020-04-03 - this setup is not working anymore. (See https://github.com/42wim/matterbridge/issues/964#issuecomment-607629250)
 
 🛑 This setup is not recommended and will disappear in future versions of Matterbridge. Please use it only if you are absolutely sure that you can not use the normal setup. Legacy tokens are, as their name indicates, a legacy feature and Slack can in the future **deprecate them at short notice** as they have a weak security model and **give access to a wide-range of privileged actions**. Always store your token securely!
 

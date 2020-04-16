@@ -6,6 +6,15 @@ Nick="yourbotname"
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
 
+# `gateway.inout` with channel key
+
+```toml
+[[gateway.inout]]
+account="irc.myirc"
+channel="#some-passworded-channel"
+options = { key="password" }
+```
+
 # SASL support on freenode when you're registered with nickserv
 
 ```toml

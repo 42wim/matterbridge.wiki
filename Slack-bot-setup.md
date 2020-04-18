@@ -20,7 +20,7 @@ Slack Docs: [Bot user tokens](https://api.slack.com/docs/token-types#bot)
 
    ![Slack's App page](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-app-page.png)
 
-2. Use [this link](https://api.slack.com/apps?new_classic_app=1) to create a classic app and fill in the app's name and select the right Slack Workspace before validating.
+2. Use [this link](https://api.slack.com/apps?new_classic_app=1) to create a classic app and fill in the app's name and select the right Slack Workspace before validating. :warning: use the link and don't click the "Create App" button.
 
    ![Create a Slack App](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-create-app.png)
 

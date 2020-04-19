@@ -42,6 +42,7 @@
     - [Charset](#charset)
     - [ColorNicks](#colornicks)
     - [DebugLevel](#debuglevel)
+    - [JoinDelay](#joindelay)
     - [MessageDelay](#messagedelay)
     - [MessageLength](#messagelength)
     - [MessageQueue](#messagequeue)
@@ -530,6 +531,17 @@ Format: int \
 Example:
 
 `DebugLevel=1`
+
+## JoinDelay
+Delay in milliseconds between channel joins.
+Only useful when you have a LOT of channels to join.
+
+Setting: OPTIONAL, RELOADABLE \
+Default: 0 \
+Format: int \
+Example:
+
+`JoinDelay=1000`
 
 ## MessageDelay
 Flood control.

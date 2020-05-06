@@ -78,7 +78,7 @@ Invite bot to chat.
 The order is important.
 
 ## Matterbridge is not relaying images/stickers/files from Telegram
-Because images/stickers/files are from non-public url's, you'll need to setup a [mediaserver](Mediaserver-setup-[advanced])
+Because images/stickers/files are from non-public url's, you'll need to setup a [mediaserver](Mediaserver-setup-(advanced))
 
 ## Matterbridge is not relaying messages to Telegram
 Did you enable `MessageFormat="HTML"` in your config?  

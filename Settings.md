@@ -61,6 +61,7 @@
     - [UseTLS](#usetls)
     - [VerboseJoinPart](#verbosejoinpart)
 - [Matrix](#matrix)
+    - [HTMLDisable](#htmldisable)
     - [Login *](#login-)
     - [NoHomeServerSuffix](#nohomeserversuffix)
     - [Password *](#password-)
@@ -711,6 +712,16 @@ Example: enable it
 # Matrix
 
 Basic config on https://github.com/42wim/matterbridge/wiki/Section-Matrix-(basic)
+
+## HTMLDisable
+#Whether to disable sending of HTML content to matrix
+#See https://github.com/42wim/matterbridge/issues/1022
+
+Setting: OPTIONAL, RELOADABLE \
+Format: boolean \
+Example: enable it
+
+`HTMLDisable=true`
 
 ## Login *
 login of your bot.

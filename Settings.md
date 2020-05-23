@@ -57,6 +57,7 @@
     - [RunCommands](#runcommands)
     - [Server *](#server--1)
     - [SkipTLSVerify](#skiptlsverify-1)
+    - [StripMarkdown](#stripmarkdown)
     - [UseSASL](#usesasl)
     - [UseTLS](#usetls)
     - [VerboseJoinPart](#verbosejoinpart)
@@ -679,6 +680,15 @@ Example:
 
 ## SkipTLSVerify
 See [SkipTLSVerify](#SkipTLSVerify)
+
+## StripMarkdown
+Strips Markdown from messages
+
+Setting: OPTIONAL \
+Format: boolean \
+Example: enable it
+
+`StripMarkdown=true`
 
 ## UseSASL
 Enable SASL (PLAIN) authentication. (freenode requires this from eg AWS hosts) \

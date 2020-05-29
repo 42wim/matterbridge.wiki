@@ -304,9 +304,9 @@ On Discord, this only works if `WebhookURL` is set (AND the message has no avata
 
 At the moment, this setting is only available for Discord.
 
-Setting: OPTIONAL, RELOADABLE
-Format: `["gateway.account1", "gateway.account2", "gateway"]`
-Example: `["irc"]` - this example will guess the avatar coming from the `irc` platform
+Setting: OPTIONAL, RELOADABLE  
+Format: `["gateway.account1", "gateway.account2", "gateway"]`  
+Example: `["irc"]` - this example will guess the avatar coming from the `irc` platform  
 
 # General
 

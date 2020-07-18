@@ -55,6 +55,7 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
   - `channel`
     - a large negative number, eg -123456789
     - [more information](https://www.linkedin.com/pulse/telegram-bots-beginners-marco-frau)
+    - ⚠️  telegram channels will always return unknown users. telegram groups will show usernames if possible
 - whatsapp
   - `48111222333-123455678999@g.us`
     - a unique group JID

@@ -28,6 +28,7 @@
 [[Matrix|Section Matrix (basic)]]  
 [[Mattermost|Section Mattermost (basic)]]  
 [[Microsoft Teams|Section MSteams (basic)]]  
+[[Nextcloud Talk|Section Nextcloud Talk (basic)]]  
 [[RocketChat|Section RocketChat (basic)]]  
 [[Slack|Section Slack (basic)]]  
 [[Sshchat|Section Sshchat (basic)]]  

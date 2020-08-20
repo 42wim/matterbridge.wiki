@@ -3,7 +3,8 @@
 #See https://core.telegram.org/bots#6-botfather 
 #and https://www.linkedin.com/pulse/telegram-bots-beginners-marco-frau
 Token="Yourtokenhere"
-RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+RemoteNickFormat="({PROTOCOL}) &lt;{NICK}&gt; "
+MessageFormat="HTMLNick"
 ```
 
 ## Retrieving your chat number from Matterbridge

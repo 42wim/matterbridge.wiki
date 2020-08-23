@@ -116,6 +116,7 @@
 - [Telegram](#telegram)
     - [EditDisable](#editdisable-4)
     - [EditSuffix](#editsuffix-4)
+    - [MediaConvertTgs](#mediaConverttgs)
     - [MediaConvertWebPToPNG](#mediaconvertwebptopng)
     - [MessageFormat](#messageformat)
     - [QuoteDisable](#quotedisable)
@@ -1146,6 +1147,20 @@ See [EditDisable](#EditDisable)
 ## EditSuffix
 
 See [EditSuffix](#EditSuffix)
+
+## MediaConvertTgs
+
+Convert Tgs (Telegram animated sticker) images to some other file format before upload.
+This requires the external dependency `lottie`, which can be installed like this:
+`pip install lottie cairosvg`
+https://github.com/42wim/matterbridge/issues/874
+
+Setting: OPTIONAL, RELOADABLE \
+Format: string \
+Values: `"png"` (still-image), `"webp"` (animated webp)
+Example: Convert to png because a gateway is involved that doesn't even understand animated webp:
+
+`MediaConvertTgs="png"`
 
 ## MediaConvertWebPToPNG
 Convert WebP images to PNG before upload.

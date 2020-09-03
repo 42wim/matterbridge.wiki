@@ -631,6 +631,7 @@ Example:
 ## NickServNick
 If you registered your bot with a service like Nickserv on freenode. \
 Also being used when `UseSASL=true` \
+Note: when `UseSASL=true`, this is the name of *your* account. \
 Note: if you want do to quakenet auth, set NickServNick="Q@CServe.quakenet.org"
 
 Setting: OPTIONAL \

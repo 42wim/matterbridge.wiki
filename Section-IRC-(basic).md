@@ -18,8 +18,8 @@ options = { key="password" }
 # Nickname registered with nickserv without SASL <!-- I do not know if this applies for SASL as well, as the server I use does not support SASL apparently -->
 
 ```toml
-[irc.dum]
-Server="irc.spi.gt:6697"
+[irc.myirc]
+Server="irc.whatever.net:6667"
 Nick="yourbotnick"
 Password="yourNickservPassword"
 ```

@@ -456,6 +456,8 @@ Bot example: \
 User example: \
 `Token="User YOUR_TOKEN_HERE"`
 
+:warning: read https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots- before using user tokens.
+
 ## ShowEmbeds
 Shows title, description and URL of embedded messages (sent by other bots)
 

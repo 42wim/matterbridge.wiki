@@ -171,3 +171,5 @@ If your Discord bot has a role that **does** have permissions to modify webhooks
 
 ## User token
 To use a user token instead of a bot, refer to the [settings page](https://github.com/42wim/matterbridge/wiki/Settings#token-)
+
+:warning: read the Discord ToS about using user tokens for automation: https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-

@@ -65,7 +65,9 @@ Message editing is not supported by discord using webhooks. If you want message 
 
 ## Error obtaining server members: HTTP 403 Forbidden
 
-See <https://github.com/42wim/matterbridge/wiki/Discord-bot-setup#privileged-gateway-intents>  
+Discord changed it's api
+
+See <https://github.com/42wim/matterbridge/wiki/Discord-bot-setup#privileged-gateway-intents> for a fix  
 See <https://github.com/42wim/matterbridge/issues/1263> for more info
 
 # Telegram 

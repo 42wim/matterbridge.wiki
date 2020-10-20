@@ -36,6 +36,13 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
   - `channel="19:82caxxxxxxxxxxxxxxxxxxxxxxxx@thread.skype"
     - as seen in the URL `?threadId=19:82abcxxxxxxxxx@thread.skype`
     - [more information](MS-Teams-setup#channelid)
+- mumble
+  - `channel id`
+    - The channel ID, as shown in the channel's "Edit" window
+- nctalk
+  - `token`
+    - The token in the URL when you are in a chat. It will be the last part of the URL.
+    - eg `xs25tz5y`
 - rocketchat
   - `#channel_name`
     - \# is required (also for private channels)

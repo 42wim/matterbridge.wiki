@@ -27,7 +27,7 @@
 [[Keybase|Section Keybase (basic)]]  
 [[Matrix|Section Matrix (basic)]]  
 [[Mattermost|Section Mattermost (basic)]]  
-[[Microsoft Teams|Section MSteams (basic)]]
+[[Microsoft Teams|Section MSteams (basic)]]  
 [[Mumble|Section Mumble (basic)]]  
 [[Nextcloud Talk|Section Nextcloud Talk (basic)]]  
 [[RocketChat|Section RocketChat (basic)]]  

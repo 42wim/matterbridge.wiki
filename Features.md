@@ -28,11 +28,11 @@ To create the setup above you'll have to create 2 gateways.
 
 See Gateway Config Advanced TODO
 # Message edits and deletes
-* Support incoming and outgoing edits and deletes: Discord, Mattermost, Slack and Telegram.
+* Support incoming and outgoing edits and deletes: Discord, Mattermost, Slack, Matrix and Telegram.
 * Support only incoming edits: Gitter. (gitter API doesn't support outgoing edits)
 * Support only incoming edits/deletes: RocketChat
-* Support only deletes: Matrix.
-* Support no deletes or edits: IRC, Steam(NR), XMPP(NR)
+* Support only edits: XMPP
+* Support no deletes or edits: IRC, Steam(NR)
 
 NR = Not researched
 

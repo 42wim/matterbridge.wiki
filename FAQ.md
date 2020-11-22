@@ -119,10 +119,8 @@ Use personal access tokens that don't expire https://docs.mattermost.com/develop
 or increase the session timeout, see https://forum.mattermost.org/t/solved-removing-the-session-timeout/3033
 
 ## Steam
-## Bridge doesn't seem to work
+### Bridge doesn't seem to work
 See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
 Apparently, the account you use needs to make a purchase on Steam for it to work. 
 
 ## Rocket.Chat
-## Alias not changing when messages are sent without receiving other messages between 
-This is a bug in Rocket.Chat. See: https://github.com/RocketChat/Rocket.Chat/issues/7549

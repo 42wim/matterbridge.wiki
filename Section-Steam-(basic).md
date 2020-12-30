@@ -1,5 +1,7 @@
-:warning: Apparently the account you use needs to do a purchase larger than 5.00USD on steam first. Gifts also work for this.
-See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663
+# ⚠️ The steam bridge is not working at the moment ⚠️ 
+
+:warning: ~~Apparently the account you use needs to do a purchase larger than 5.00USD on steam first. Gifts also work for this.
+See https://github.com/42wim/matterbridge/issues/351 and https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663~~
 
 ```toml
 [steam.mysteam]
@@ -23,3 +25,5 @@ Troubleshooting Tips:
 * ~18 digit numeric group ID in the channel="123456789012345678" section of the gateway
 * Find group id from URL of group profile https://steamcommunity.com/gid/123456789012345678
 * Vanity URLs will obfuscate the gid
+
+~~~

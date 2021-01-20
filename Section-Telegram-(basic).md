@@ -47,4 +47,4 @@ You: Disable
 
 BotFather: Success! The new status is: DISABLED. /help
 ```
-Copied from [https://stackoverflow.com/questions/38565952/how-to-receive-messages-in-group-chats-using-telegram-bot-api](This Stack Overflow answer.)
+Copied from [This stack overflow answer](https://stackoverflow.com/a/45441585)

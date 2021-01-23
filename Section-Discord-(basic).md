@@ -154,7 +154,7 @@ SyncTopic=false
 If you grant the bot the "Manage Webhooks" permission, it will automatically load and create webhooks in every bridged channel. You can even grant that permission on specific channels, if you don't want to give it global permission.
 
 1. Server Settings -> Roles
-2. Select your app's role
+2. Select your app's role (see [here](https://support.discord.com/hc/en-us/articles/206029707-How-do-I-set-up-Permissions-) for more info about how to create roles)
 3. Grant "Manage Webhooks"
 
 Then, just provide `AutoWebhooks=true` for the Discord account settings, as shown below:

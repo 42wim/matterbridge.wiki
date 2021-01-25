@@ -36,7 +36,7 @@
 [[Steam|Section Steam (basic)]]  
 [[Telegram|Section Telegram (basic)]]  
 [[Twitch|Section Twitch (basic)]] 
-[[VK|Section VK (basic)]] 
+[[VK|Section VK (basic)]]   
 [[WhatsApp|Section WhatsApp (basic)]]  
 [[XMPP|Section XMPP (basic)]]  
 [[Zulip|Section Zulip (basic)]]  

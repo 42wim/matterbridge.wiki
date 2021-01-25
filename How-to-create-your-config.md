@@ -22,6 +22,7 @@ In the example we only use 2 protocols.
 * [[Section-Steam-(basic)]] 
 * [[Section-Telegram-(basic)]] 
 * [[Section-Twitch-(basic)]]
+* [[Section-VK-(basic)]]
 * [[Section-Whatsapp-(basic)]]
 * [[Section-XMPP-(basic)]] 
 * [[Section-Zulip-(basic)]]

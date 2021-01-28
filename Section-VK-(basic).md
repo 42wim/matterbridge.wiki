@@ -6,9 +6,6 @@ Token="Yourtokenhere"
 #Group ID
 #For example in URL https://vk.com/public168963511 group ID is 168963511
 GroupID=123456789
-
-#If enabled this will relay attachments as URLs
-UseFileURL=false
 ```
 # Setup
 

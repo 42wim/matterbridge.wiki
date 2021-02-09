@@ -16,6 +16,8 @@ Server="name or uid of guild" # picked from guilds the bot is connected to
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
 
+The [bot setup](https://github.com/42wim/matterbridge/wiki/Discord-bot-setup) takes a bit of time, but it's necessary. Make sure you also get the "Members Intent" checkbox.
+
 **Full list**
 
 <details><summary>Entire set of options that can be used in a Discord gateway</summary>

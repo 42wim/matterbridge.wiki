@@ -48,4 +48,5 @@
 
 **Developer**  
 [[API]]  
+[[Tengo scripting|Tengo]]  
 [[Making gateways|Gateway: developing new one]]  

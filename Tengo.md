@@ -1,5 +1,3 @@
-# Tengo
-
 Tengo can be used fo advanced scripting in matterbridge, you can modify incoming and outgoing messages.
 
 You can also use it to modify the `{TENGO}` parameter in the `RemoteNickFormat`.

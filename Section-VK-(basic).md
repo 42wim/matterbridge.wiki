@@ -9,7 +9,7 @@ GroupID=123456789
 ```
 # Setup
 
-1. Create new group
+1. Create new Community
 2. Manage > API Usage > Create Token
 3. Select scope as in the screenshot
 

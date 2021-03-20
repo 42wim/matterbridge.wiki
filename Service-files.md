@@ -20,6 +20,10 @@ LimitNOFILE=49152
 [Install]
 WantedBy=multi-user.target
 ```
+Reload systemd with `sudo systemctl daemon-reload`
+
 Enable with `sudo systemctl enable matterbridge.`
+
 Start with `sudo systemctl start matterbridge`
+
 Created by Minecraftchest1

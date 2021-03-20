@@ -43,6 +43,7 @@
 
 **Advanced**  
 [[Mediaserver setup|Mediaserver setup (advanced)]]  
+[[Service files]]
 
 ----
 

@@ -11,6 +11,7 @@ FAQ for:
 * [Mattermost](#mattermost)
 * [Steam](#steam)
 * [Rocket.Chat](#rocket-chat)
+* [Keybase](#keybase)
 
 # Slack
 ## Messages come from Slack API tester
@@ -133,3 +134,9 @@ See https://github.com/42wim/matterbridge/issues/351 and https://support.steampo
 Apparently, the account you use needs to make a purchase on Steam for it to work. 
 
 ## Rocket.Chat
+
+## Keybase
+
+### Edit and deletes not working
+
+Not support by the library we use (https://github.com/keybase/go-keybase-chat-bot/)

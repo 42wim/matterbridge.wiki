@@ -123,6 +123,7 @@
     - [MessageFormat](#messageformat)
     - [QuoteDisable](#quotedisable)
     - [QuoteFormat](#quoteformat)
+    - [QuoteLengthLimit](#quotelengthlimit)
     - [DisableWebPagePreview](#disablewebpagepreview)
     - [Token *](#token--3)
     - [UseFirstName](#usefirstname)
@@ -1237,6 +1238,15 @@ Default: `"{MESSAGE} (re @{QUOTENICK}: {QUOTEMESSAGE})"` \
 Example: 
 
 `QuoteFormat="{MESSAGE} (re @{QUOTENICK}: {QUOTEMESSAGE})"`
+
+## QuoteLengthLimit
+Limits {QUOTEMESSAGE} into integer characters specified in this.
+
+Setting: OPTIONAL \
+Format: integer \
+Example:
+
+`QuoteLengthLimit=46`
 
 ## DisableWebPagePreview
 Disables link previews for links in messages

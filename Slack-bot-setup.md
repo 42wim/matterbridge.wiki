@@ -62,13 +62,13 @@ The only thing that remains now is to set up the newly created bot on the Slack 
 
 1. On your Slack server you need to add the newly created bot to the relevant channels. Simply use the `/invite @<botname>` command in the chatbox.
 
-   ![Invite the bot user to a channel](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-invite-bot.png)
+   <img width="527" alt="Invite the bot user to a channel" src="https://user-images.githubusercontent.com/22248748/119407127-c9742f00-bcb1-11eb-870d-7e38335f58df.png">
 
 2. Repeat the invite process for each channel that Matterbridge needs to sync. :warning: Also, don't forget to do this in the future when you want to sync more channels.
 
 Now you are all set to go. Just configure and start your Matterbridge instance and see the messages flowing.
 
-![All done!](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-finished.png)
+   <img width="487" alt="Hello from Zulip!" src="https://user-images.githubusercontent.com/22248748/119406733-320edc00-bcb1-11eb-9e20-28ecd0b98d5d.png">
 
 
 # Legacy setup

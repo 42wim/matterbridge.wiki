@@ -58,7 +58,7 @@ The only thing that remains now is to set up the newly created bot on the Slack 
 
    ![Invite the bot user to a channel](https://github.com/42wim/matterbridge/blob/master/img/slack-setup-invite-bot.png)
 
-2. Repeat the invite process for each channel that Matterbridge needs to sync.
+2. Repeat the invite process for each channel that Matterbridge needs to sync. Also, don't forget to do this in the future when you want to sync more channels.
 
 Now you are all set to go. Just configure and start your Matterbridge instance and see the messages flowing.
 

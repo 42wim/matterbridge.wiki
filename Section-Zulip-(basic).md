@@ -15,9 +15,14 @@ Server="https://yourserver.com"
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 ```
 
-
-
 ![](https://snag.gy/CvlUEH.jpg)
+
+:warning: Don't forget to make sure that the streams you want to bridge
+
+1. exist, and
+2. are subscribed to by the new bot
+
+Otherwise, things will break. You can subscribe the bot using the stream's settings, under "Stream membership".
 
 ## caveats
 

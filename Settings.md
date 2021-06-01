@@ -1387,8 +1387,8 @@ Example: enable it
 
 ## SessionFile
 First time that you login you will need to scan QR code, then credentials willl be saved in a session file
-If you won't set SessionFile then you will need to scan QR code on every restart
-Bby default the session is stored only in memory, till restarting matterbridge.
+If you do not set a `SessionFile`, you will need to scan your QR code on every restart.
+By default the session is stored only in memory until restarting matterbridge.
 
 Setting: OPTIONAL \
 Format: string \

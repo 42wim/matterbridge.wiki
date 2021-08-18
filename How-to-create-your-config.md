@@ -113,3 +113,5 @@ Run matterbridge
 
 ### Step 8 optional
 Look at more advanced [[Settings]] that you can add to your bridges.
+
+Note: An additional guide is available at https://minecraftchest1.wordpress.com/2021/06/05/how-to-install-and-setup-matterbridge/

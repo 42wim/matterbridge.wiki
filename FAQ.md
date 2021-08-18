@@ -13,6 +13,13 @@ FAQ for:
 * [Rocket.Chat](#rocket-chat)
 * [Keybase](#keybase)
 
+# General
+## Message being skipped
+
+(From https://github.com/42wim/matterbridge/discussions/1566)
+
+Matterbridge does not relay messages from the user account that it is logged in as. Make sure it has its own account.
+
 # Slack
 ## Messages come from Slack API tester
 Did you set `RemoteNickFormat`?    

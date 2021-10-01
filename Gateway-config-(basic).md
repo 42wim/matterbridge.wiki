@@ -14,6 +14,8 @@ channel="protocol2channel"
 
 See [[Gateway-config-(channel-rules)]] to see how ```protocolchannel``` or ```protocol2channel``` should be defined.
 
+To bridge more than one pair of channels, simply define multiple gateways with their associated channels.
+
 ### Environment variables
 
 Environment variables can be used to override configuration settings, using the form:

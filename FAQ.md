@@ -151,6 +151,6 @@ Not support by the library we use (https://github.com/keybase/go-keybase-chat-bo
 
 ## Teams
 
-### Sending messages with attachments and images
+### Receiving messages with attachments and images
 
 Not supported by Microsoft API

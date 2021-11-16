@@ -71,6 +71,10 @@ Discord changed its API:
 See <https://github.com/42wim/matterbridge/wiki/Discord-bot-setup#privileged-gateway-intents> for a fix  
 See <https://github.com/42wim/matterbridge/issues/1263> for more info
 
+## Do I need to allow inbound connections for webhooks to work
+
+No. 
+
 # Telegram 
 
 ## Matterbridge is not relaying messages from Telegram

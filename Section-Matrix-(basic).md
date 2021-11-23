@@ -12,6 +12,13 @@ Server="https://matrix.org"
 Login="yourlogin"
 Password="yourpass"
 
+#Alternatively you can use MXID and access token (open https://app.element.io/
+#in INCOGNITO mode, open Settings -> lowest tab and above "clear cache and reload"
+#you can find the access token. Close the window without logging out
+#(or the token gets invalid (if it leaks, it can be removed by logging in and using the sessions menu))
+#MxID="@yourbot:example.net"
+#Token="tokenforthebotuser"
+
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 
 #Whether to send the homeserver suffix. eg ":matrix.org" in @username:matrix.org

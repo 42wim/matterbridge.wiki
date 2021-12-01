@@ -21,7 +21,7 @@ services:
     image: 42wim/matterbridge
     restart: unless-stopped
     volumes:
-    - ./matterbridge:/etc/matterbridge
+    - ./matterbridge.toml:/etc/matterbridge/matterbridge.toml
 ```
 
 Afterwards start the container with `docker-compose up -d`.

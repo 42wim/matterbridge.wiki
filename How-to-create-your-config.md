@@ -8,6 +8,7 @@ In the example we only use 2 protocols.
 
 * [[Section-Discord-(basic)]] 
 * [[Section-Gitter-(basic)]] 
+* [[Section-Harmony-(basic)]]
 * [[Section-IRC-(basic)]] 
 * [[Section-Keybase-(basic)]]
 * [[Section-Matrix-(basic)]] 

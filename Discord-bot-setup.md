@@ -33,8 +33,9 @@ Click "Save Changes"
 
 ## Invite bot
 
-Now its time to invite your bot to your server. Don't worry about your bot being started for this next step. You can get this under General Information
-![Client ID](https://i.imgur.com/xS2IveF.png)
+Now its time to invite your bot to your server. Don't worry about your bot being started for this next step. You can get this under OAuth2 → General
+![Client ID](https://github.com/jtagcat/jtagcat/raw/main/pl/comment/discord_clientid.png)
+
 
 Change the client_id to your Client ID under App Details, then go to this url 
 

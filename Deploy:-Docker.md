@@ -22,6 +22,7 @@ services:
     restart: unless-stopped
     volumes:
     - ./matterbridge.toml:/etc/matterbridge/matterbridge.toml
+#    command: -debug
 ```
 
-Afterwards start the container with `docker-compose up -d`.
+Afterwards, start the container with `docker-compose up -d`.

@@ -3,11 +3,11 @@
 Create your matterbridge.toml file locally eg in `./matterbridge/matterbridge.toml`.
 
 ```bash
-docker run -ti --mount "type=bind,source=$(pwd)/matterbridge,target=/etc/matterbridge" 42wim/matterbridge
+docker run -ti --mount "type=bind,source=$(pwd)/matterbridge,target=/etc/matterbridge" 42wim/matterbridge:stable
 
 # Or, for older docker versions:
 #
-# docker run -ti -v ./matterbridge:/etc/matterbridge 42wim/matterbridge
+# docker run -ti -v ./matterbridge:/etc/matterbridge 42wim/matterbridge:stable
 ```
 
 ## Docker Compose
@@ -18,7 +18,7 @@ Create your matterbridge.toml file locally for example in `./matterbridge/matter
 version: '3.7'
 services:
   matterbridge:
-    image: 42wim/matterbridge
+    image: 42wim/matterbridge:stable
     restart: unless-stopped
     volumes:
     - ./matterbridge.toml:/etc/matterbridge/matterbridge.toml

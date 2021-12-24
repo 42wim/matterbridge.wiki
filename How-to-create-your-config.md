@@ -69,7 +69,7 @@ enable=true
 
 [[gateway.inout]]
 account="discord.mydiscord"
-channel="general"
+channel="ID:0118999881999"
 
 [[gateway.inout]]
 account="gitter.mygitter"

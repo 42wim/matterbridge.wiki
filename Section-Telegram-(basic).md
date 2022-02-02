@@ -14,6 +14,10 @@ Matterbridge can output your chat number as debug information. Here's how.
  - Make sure to disable privacy mode on the bot.
 - Configure Matterbridge as illustrated above
 - Join the bot to your Telegram group
+
+### Via /chatId 
+- Available in matterbridge 1.24.0, enter `/chatId` in the chat and the bot will reply with the ID
+
 ### Generate events / output
 - Start Matterbridge with your new configuration in debug mode like so: ``` matterbridge -debug -conf matterbridge.toml```
 - Create traffic in your group, chat up your bot.

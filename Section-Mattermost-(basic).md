@@ -20,6 +20,7 @@ Password="yourpass"
 
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 PrefixMessagesWithNick=true
+PreserveThreading=true
 ```
 
 ## HTTP (unsecure)
@@ -43,4 +44,5 @@ Password="yourpass"
 NoTLS=false
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
 PrefixMessagesWithNick=true
+PreserveThreading=true
 ```

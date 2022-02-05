@@ -14,6 +14,8 @@ Token="YOUR_TOKEN_HERE"
 Server="name or uid of guild" # picked from guilds the bot is connected to
 
 RemoteNickFormat="[{PROTOCOL}] <{NICK}> "
+# Map threads from other bridges on discord replies
+PreserveThreading=true
 ```
 
 The [bot setup](https://github.com/42wim/matterbridge/wiki/Discord-bot-setup) takes a bit of time, but it's necessary. Make sure you also get the "Members Intent" checkbox.

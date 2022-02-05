@@ -6,6 +6,8 @@ NB: For the full Slack setup guide please check [this page](https://github.com/4
 [slack.myslack]
 Token="xoxb-123456789-aBeautifulBotToken"
 RemoteNickFormat="{BRIDGE} - @{NICK}"
+# this will maps threads from other bridges on slack threads
+PreserveThreading=true
 ```
 
 # Legacy configuration

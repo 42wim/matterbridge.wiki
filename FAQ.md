@@ -75,6 +75,10 @@ See <https://github.com/42wim/matterbridge/issues/1263> for more info
 
 No. 
 
+## Replies show the botname instead of the username/avatar
+
+This is a discord limitation: https://github.com/42wim/matterbridge/issues/1558#issuecomment-1030713994
+
 # Telegram 
 
 ## Matterbridge is not relaying messages from Telegram

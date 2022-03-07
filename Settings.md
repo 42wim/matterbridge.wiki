@@ -35,6 +35,7 @@
     - [ShowEmbeds](#showembeds)
     - [UseUserName](#useusername)
     - [UseDiscriminator](#usediscriminator)
+    - [WebhookURL](#webhookurl)
     - [AutoWebhooks](#autowebhooks)
     - [EditDisable](#editdisable-1)
     - [EditSuffix](#editsuffix-1)
@@ -489,6 +490,16 @@ Format: boolean \
 Example:
 
 `UseDiscriminator=true`
+
+## WebhookURL
+Specify WebhookURL. If given, will relay messages using the Webhook, which gives a better look to messages.
+This only works if you have one discord channel, if you have multiple discord channels you'll have to specify it in the gateway config
+
+Setting: OPTIONAL \
+Format: string \
+Example:
+
+`WebhookURL="Yourwebhooktokenhere"` 
 
 ## AutoWebhooks
 Relay messages using the Webhook, which gives a better look to messages. Needs "Manage Webhooks" permission to function.

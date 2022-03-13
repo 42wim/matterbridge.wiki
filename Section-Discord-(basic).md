@@ -2,6 +2,7 @@
 
 **Basic example**
 ```toml
+[discord]
 [discord.mydiscord]
 
 # You can get your token by following the instructions on

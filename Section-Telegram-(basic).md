@@ -24,7 +24,7 @@ enable=true
     account="discord.mydiscord"
     channel="channel-name" 
 ```
-The easiest way to retrieve your channel id is to navigate to https://web.telegram.org/ and simply copy the numbers at the end of the hyperlink into the `xxx` position. 
+The easiest way to retrieve your channel id is to navigate to https://web.telegram.org/ and simply copy the numbers at the end of the hyperlink into the `xxx` position in the example snippet above. 
 
 
 To add more nodes to this bridge, you simply need to add additional `[[gateway.inout]]` fields.

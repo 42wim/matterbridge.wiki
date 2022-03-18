@@ -5,7 +5,6 @@
 Token="Yourtokenhere"
 RemoteNickFormat="({PROTOCOL}) {NICK} "
 MessageFormat="HTMLNick"
-IgnoreMessages="^/" #Ignore bot command spam
 ```
 
 ## Retrieving your chat number from Matterbridge
@@ -58,6 +57,11 @@ Matterbridge can output your chat number as debug information. Here's how.
 ## Tutorial
 
 This basic example will guide you through getting started on your first Telegram bridge. 
+
+- Create your bot and retrieve your API token. 
+- Make sure to disable privacy mode.
+- Add the bot to your Telegram group
+- Set up the Matterbridge configuration.
 
 ### 1. Speak to the BotFather. 
 

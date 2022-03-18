@@ -88,7 +88,7 @@ Now add this newly created bot to the Telegram chat you're trying to bridge.
 
 ### 2. Add your config to Matterbridge. 
 
-Here is an example gateway bridging `Discord`<>`Telegram`
+Here is an example gateway bridging `Discord`<>`Telegram` which should be placed in your `matterbridge.toml` (or equivalent)
 
 ```toml
 # / 
@@ -96,8 +96,8 @@ Here is an example gateway bridging `Discord`<>`Telegram`
 # / 
 [telegram]
     [telegram.mytelegram]
-        Token="token" 
-        RemoteNickFormat="<{NICK}> " # How your message will be bridged. 
+        Token="your_token_from_botfather" 
+        RemoteNickFormat="<{NICK}> " # How your message will be formatted when bridged. 
         MessageFormat="HTMLNick :"
         QuoteFormat="{MESSAGE} (re @{QUOTENICK}: {QUOTEMESSAGE})"
         QuoteLengthLimit=46 # Truncuate long quotes to prevent spammy bridged messages

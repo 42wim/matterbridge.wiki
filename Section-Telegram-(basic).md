@@ -119,6 +119,8 @@ enable=true
     channel="channel-name" 
 ```
 
+> See all possible settings [here](https://github.com/42wim/matterbridge/wiki/Settings#telegram)
+
 The easiest way to retrieve your channel id is to navigate to https://web.telegram.org/ and simply copy the numbers at the end of the hyperlink into the `xxx` position in the example snippet above. 
 
 

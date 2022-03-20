@@ -357,7 +357,7 @@ Example: do not upload html and htm extension
 ## MediaDownloadPath
 MediaDownloadPath is the filesystem path where the media file will be placed, instead of uploaded, for if Matterbridge has write access to the directory your webserver is serving. \
 It is an alternative to MediaServerUpload.
-More information https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29
+More information [https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29](https://bit.ly/3N6k00D)
 
 Setting: OPTIONAL, RELOADABLE, GENERAL \
 Format: string \
@@ -379,7 +379,7 @@ Example:
 ## MediaServerDownload
 The MediaServerDownload will be used so that bridges without native uploading support:
 gitter, irc and xmpp will be shown links to the files on MediaServerDownload
-More information https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29
+More information [https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29](https://bit.ly/3N6k00D)
 
 Setting: OPTIONAL, RELOADABLE, GENERAL \
 Format: string \
@@ -392,7 +392,7 @@ Example:
 Used for uploading images/files/video to a remote "mediaserver" (a webserver like caddy for example). \
 When configured images/files uploaded on bridges like mattermost, slack, telegram will be
 downloaded and uploaded again to MediaServerUpload URL.
-More information https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29
+More information [https://github.com/42wim/matterbridge/wiki/Mediaserver-setup-%28advanced%29](https://bit.ly/3N6k00D)
 
 Setting: OPTIONAL, RELOADABLE, GENERAL \
 Format: string \

@@ -1,4 +1,4 @@
-# systemd
+# SystemD
 
 A sample systemd unit to run matterbridge in the background, restarting if necessary.
 

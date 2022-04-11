@@ -78,6 +78,7 @@ No.
 ## Replies show the botname instead of the username/avatar
 
 This is a discord limitation: https://github.com/42wim/matterbridge/issues/1558#issuecomment-1030713994
+You can do a workaround by setting `PreserveThreading=false`
 
 # Telegram 
 

@@ -42,7 +42,7 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
   - `channel id`
     - The channel ID, as shown in the channel's "Edit" window
 - nctalk
-  - `token`
+  - `channel`
     - The token in the URL when you are in a chat. It will be the last part of the URL.
     - eg `xs25tz5y`
 - rocketchat

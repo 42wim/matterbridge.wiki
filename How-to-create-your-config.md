@@ -3,7 +3,7 @@ Create an empty matterbridge.toml file.
 
 ### Step 2
 Choose the protocols you want to bridge below, and copy paste those into your config file.   
-You can select as much different protocols as you like.   
+You can select as many different protocols as you'd like.   
 In the example we only use 2 protocols.
 
 * [[Section-Discord-(basic)]] 

@@ -1,7 +1,7 @@
 Welcome to the matterbridge wiki!  
 
-### Create your config
-Some simple steps to create your configuration: [[How-to-create-your-config]]
+### [Download](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip)
+And create your configuration: [[How-to-create-your-config]]
 
 ### Settings
 All possible [[Settings]]

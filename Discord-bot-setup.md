@@ -108,4 +108,4 @@ Token="NzY1OTgwMjA2Nzc4Mjg2MTIx.Gpz4tE.HOslqKftF2_bm2y_bIaaACyy3_vLBmbevl02JQ"
 # ....
 ``` 
 
-Then [[Section-Discord-(basic)|set up your individual bridges]].
+Then [[set up your individual bridges|Section-Discord-(basic)]].
